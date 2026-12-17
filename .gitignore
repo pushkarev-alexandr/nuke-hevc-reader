@@ -1,0 +1,25 @@
+# CMake builds, plugin binaries and release archives
+/build/
+/cmake-build-*/
+/out/
+/plugins/
+/dist/
+
+# Local developer settings
+/.vs/
+/.vscode/
+/CMakeUserPresets.json
+
+# Python
+/.venv/
+__pycache__/
+*.py[cod]
+
+# Local footage and unfinished conversions
+*.mp4
+*.mov
+*.m4v
+.hevc-*.part
+
+# Synthetic clip required by tests/smoke.py
+!/tests/fixtures/hevc-main10.mp4
